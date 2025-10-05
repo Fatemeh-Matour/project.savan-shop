@@ -1,0 +1,474 @@
+body {
+  background-color: rgb(172, 132, 83);
+}
+#bigdiv {
+  width: 60rem;
+  height: 65rem;
+  background-color: rgb(247, 239, 230);
+  border-radius: 2rem;
+  position: relative;
+  left: 20rem;
+  top: 5rem;
+}
+#divcollection {
+  width: 15rem;
+  height: 30rem;
+  background-color: rgb(172, 132, 83);
+  position: absolute;
+  left: 44.9rem;
+  top: 0.1rem;
+  border-top-right-radius: 2rem;
+}
+#divorod {
+  width: 10rem;
+  height: 2rem;
+  background-color: rgb(172, 132, 83);
+  border-radius: 0.5rem;
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.3rem;
+  align-items: center;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-left: 0.8rem;
+  position: absolute;
+  left: 1.5rem;
+  top: 1.5rem;
+}
+.imguser {
+  width: 2.2rem;
+  height: 2rem;
+  position: absolute;
+  left: 7.5rem;
+}
+#divsabad {
+  width: 3.7rem;
+  height: 2.6rem;
+  background-color: rgb(172, 132, 83);
+  border-radius: 0.5rem;
+  position: absolute;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+  left: 13rem;
+  top: 1.5rem;
+}
+.imgsabad {
+  width: 2.8rem;
+  height: 2.8rem;
+  position: relative;
+  left: 0.3rem;
+}
+.line {
+  position: absolute;
+  top: 3rem;
+  left: 1.5rem;
+  color: rgb(243, 207, 159);
+}
+#savan {
+  font-family: cursive;
+  font-size: 3.5rem;
+  position: absolute;
+  left: 35rem;
+  top: 1rem;
+  color: rgb(172, 132, 83);
+}
+#collection {
+  font-family: cursive;
+  font-size: 3.1rem;
+  position: absolute;
+  left: 45.4rem;
+  top: 1.4rem;
+  color: white;
+}
+.instagram {
+  width: 2rem;
+  height: 2rem;
+  position: absolute;
+  top: 6.5rem;
+  left: 1.7rem;
+}
+#savaninsta {
+  font-size: 1.3rem;
+  color: rgb(172, 132, 83);
+  position: relative;
+  top: 6.8rem;
+  left: 4rem;
+}
+#pirahan {
+  width: 14rem;
+  position: absolute;
+  border-top-left-radius: 8rem;
+  border-top-right-radius: 8rem;
+  left: 38rem;
+  top: 9.1rem;
+}
+#ball {
+  width: 1.8rem;
+  position: absolute;
+  left: 56.5rem;
+  top: 6.5rem;
+}
+.span1 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1rem;
+  color: rgb(231, 191, 139);
+  position: absolute;
+  left: 48.5rem;
+  top: 6.5rem;
+  font-weight: 500;
+}
+.span2 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1rem;
+  color: rgb(231, 191, 139);
+  position: absolute;
+  left: 41.2rem;
+  top: 6.5rem;
+  font-weight: 500;
+}
+.span3 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1rem;
+  color: rgb(231, 191, 139);
+  position: absolute;
+  left: 36rem;
+  top: 6.5rem;
+  font-weight: 500;
+}
+.span4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1rem;
+  color: rgb(231, 191, 139);
+  position: absolute;
+  left: 30rem;
+  top: 6.5rem;
+  font-weight: 500;
+}
+.span5 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1rem;
+  color: rgb(231, 191, 139);
+  position: absolute;
+  left: 25rem;
+  top: 6.5rem;
+  font-weight: 500;
+}
+#divleft {
+  width: 4rem;
+  height: 4rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.4rem 0.4rem 0.3rem rgb(243, 218, 180);
+  position: relative;
+  top: 11rem;
+  left: 10rem;
+}
+#divright {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.3rem 0.3rem 0.3rem rgb(243, 218, 180);
+  position: relative;
+  top: 11.5rem;
+  left: 26rem;
+}
+#trend {
+  display: inline-block;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 4rem;
+  font-weight: 500;
+  position: absolute;
+  left: 11rem;
+  top: 9rem;
+  color: rgb(172, 132, 83);
+  text-shadow: 4px 4px 4px rgb(172, 142, 103);
+}
+#trend2 {
+  direction: rtl;
+  display: inline-block;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 3.2rem;
+  font-weight: 500;
+  position: absolute;
+  left: 12rem;
+  top: 14rem;
+  color: rgb(172, 132, 83);
+  text-shadow: 4px 4px 4px rgb(172, 142, 103);
+}
+#trend3 {
+  display: inline-block;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  position: absolute;
+  left: 16.8rem;
+  top: 19rem;
+  direction: rtl;
+  color: rgb(196, 155, 103);
+}
+#divshopp {
+  width: 8rem;
+  height: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: rgb(172, 132, 83);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(248, 241, 232);
+  font-weight: 500;
+  text-align: center;
+  padding-left: 2.1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-right: 0.5rem;
+  position: relative;
+  top: 15rem;
+  left: 18.2rem;
+}
+.angleimg {
+  width: 2rem;
+  position: absolute;
+  left: 0.1rem;
+  top: 0.2rem;
+}
+.angleimg2 {
+  width: 2rem;
+  position: absolute;
+  left: 0.8rem;
+  top: 0.2rem;
+}
+#div1 {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.4rem 0.4rem 0.3rem rgb(243, 218, 180);
+  position: absolute;
+  top: 33rem;
+  left: 55rem;
+}
+.imgtruck {
+  width: 2.5rem;
+  position: relative;
+  left: 0.6rem;
+  top: 0.7rem;
+}
+.texttruck {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(172, 132, 83);
+  font-size: 1.1rem;
+  font-weight: 600;
+  position: absolute;
+  top: 34rem;
+  left: 46rem;
+}
+#div2 {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.4rem 0.4rem 0.3rem rgb(243, 218, 180);
+  position: absolute;
+  top: 33rem;
+  left: 40.8rem;
+}
+.imgcheck {
+  width: 2.5rem;
+  position: relative;
+  left: 0.5rem;
+  top: 0.5rem;
+}
+#textcheck {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(172, 132, 83);
+  font-size: 1.1rem;
+  font-weight: 600;
+  position: absolute;
+  top: 34rem;
+  left: 29.8rem;
+}
+#badge {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.4rem 0.4rem 0.3rem rgb(243, 218, 180);
+  position: absolute;
+  top: 33rem;
+  left: 24.5em;
+}
+.imgbadge {
+  width: 2.5rem;
+  position: relative;
+  left: 0.5rem;
+  top: 0.5rem;
+}
+#textbadge {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(172, 132, 83);
+  font-size: 1.1rem;
+  font-weight: 600;
+  position: absolute;
+  top: 34rem;
+  left: 16.8rem;
+}
+#door {
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: rgb(236, 204, 162);
+  border-radius: 8rem;
+  box-shadow: 0.4rem 0.4rem 0.3rem rgb(243, 218, 180);
+  position: absolute;
+  top: 33rem;
+  left: 11.5em;
+}
+.doorimg {
+  width: 2.6rem;
+  position: relative;
+  left: 0.5rem;
+  top: 0.4rem;
+}
+#textdoor {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(172, 132, 83);
+  font-size: 1.1rem;
+  font-weight: 600;
+  position: absolute;
+  top: 34rem;
+  left: 1.4rem;
+}
+#new {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.8rem;
+  color: rgb(172, 132, 83);
+  text-shadow: 3px 5px 5px rgb(231, 191, 139);
+  position: absolute;
+  left: 45rem;
+  top: 39rem;
+}
+#sightAll {
+  width: 8rem;
+  height: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: rgb(172, 132, 83);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: rgb(248, 241, 232);
+  font-weight: 600;
+  text-align: center;
+  padding-left: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  position: absolute;
+  top: 40.5rem;
+  left: 2rem;
+}
+.sightimg {
+  width: 2.5rem;
+  position: absolute;
+  left: 0.5rem;
+  top: 0.1px;
+}
+#crap1 {
+  width: 12rem;
+  height: 20rem;
+  border-top-left-radius: 7rem;
+  border-top-right-radius: 7rem;
+  background-color: white;
+  position: absolute;
+  top: 44rem;
+  left: 2rem;
+}
+.imgcrap {
+  width: 11rem;
+  height: 11rem;
+  border-top-left-radius: 5rem;
+  border-top-right-radius: 5rem;
+  position: relative;
+  left: 0.5rem;
+  top: 0.5rem;
+}
+.namecrap {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: rgb(172, 132, 83);
+  position: relative;
+  left: 2rem;
+  top: 0.7rem;
+}
+.price {
+  direction: rtl;
+  font-family: cursive;
+  color: rgb(172, 132, 83);
+  font-size: 0.9rem;
+  position: relative;
+  top: 2rem;
+  left: 0.2rem;
+}
+.strokthrogh {
+  direction: rtl;
+  font-family: cursive;
+  color: rgb(172, 132, 83);
+  font-size: 0.9rem;
+  text-decoration: line-through;
+  position: relative;
+  top: 2rem;
+  left: 1.1rem;
+}
+.sabadkharid {
+  width: 2.8rem;
+  height: 2rem;
+  background-color: rgb(172, 132, 83);
+  position: relative;
+  left: 0.3rem;
+  top: 3.2rem;
+  border-radius: 0.2rem;
+}
+.addshopping {
+  width: 1.9rem;
+  position: relative;
+  top: 0.1rem;
+  left: 0.4rem;
+}
+.see {
+  width: 8rem;
+  height: 2rem;
+  background-color: rgb(172, 132, 83);
+  color: rgb(243, 218, 180);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border-radius: 0.2rem;
+  font-size: 1.2rem;
+  position: absolute;
+  left: 3.6rem;
+  top: 17.3rem;
+  text-align: center;
+}
+#crap2{
+  width: 12rem;
+  height: 20rem;
+  border-top-left-radius: 7rem;
+  border-top-right-radius: 7rem;
+  background-color: white;
+  position: absolute;
+  top: 44rem;
+  left: 16.5rem;
+}
+#crap3{
+  width: 12rem;
+  height: 20rem;
+  border-top-left-radius: 7rem;
+  border-top-right-radius: 7rem;
+  background-color: white;
+  position: absolute;
+  top: 44rem;
+  left: 31.5rem;
+}
+#crap4{
+  width: 12rem;
+  height: 20rem;
+  border-top-left-radius: 7rem;
+  border-top-right-radius: 7rem;
+  background-color: white;
+  position: absolute;
+  top: 44rem;
+  left: 46rem;
+}
